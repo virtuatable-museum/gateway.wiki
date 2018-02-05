@@ -1,0 +1,1 @@
+This documentation presents the way of issuing requests and handling responses on or API.
